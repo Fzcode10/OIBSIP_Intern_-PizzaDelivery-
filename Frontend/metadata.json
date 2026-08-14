@@ -1,0 +1,6 @@
+{
+  "name": "Name Pizza",
+  "description": "Artisanal hearth-baked pizza delivery, party order planning, full menu with active basket, and custom dark mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
